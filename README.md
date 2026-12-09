@@ -288,6 +288,7 @@ The agent capabilities are denoted by:
 | ProjectEval | ②, ① | SWE | Text | [Paper](https://aclanthology.org/2025.findings-acl.1036/) | [Code](https://github.com/RyanLoil/ProjectEval/) [Website](https://ryanloil.github.io/ProjectEval/) |
 | DA-Code | ①, ③ | Data Science, SWE | Text | [Paper](https://aclanthology.org/2024.emnlp-main.748/) | [Code](https://aclanthology.org/2024.emnlp-main.748/) [Website](https://github.com/yiyihum/da-code) |
 | ColBench | ②, ①, ③ | SWE, Web Dev | Text | [Paper](https://arxiv.org/abs/2503.15478) | [Code](https://arxiv.org/abs/2503.15478) [Website](https://github.com/facebookresearch/sweet_rl) |
+| WebWorld | ⑥, ①, ③ | Web Dev, Code | Text, Visual | [Paper](https://arxiv.org/abs/2608.30530) | - |
 | NoCode-bench | ②, ① | SWE | Text | [Paper](https://arxiv.org/abs/2507.18130) | [Code](https://github.com/NoCode-bench/NoCode-bench) [Website](https://nocodebench.org/) |
 | MLE-Bench | ②, ①, ③ | MLE | Text | [Paper](https://openreview.net/forum?id=6s5uXNWGIh) | [Code](https://github.com/openai/mle-bench/) [Website](https://openai.com/index/mle-bench/) |
 | PaperBench | ②, ①, ③ | MLE | Text | [Paper](https://openreview.net/forum?id=xF5PuTLPbn) | [Code](https://github.com/openai/preparedness/tree/main/project/paperbench) [Website](https://openai.com/index/paperbench/) |
