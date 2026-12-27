@@ -259,6 +259,7 @@ The agent capabilities are denoted by:
 | TextWorld | ②, ① | Text Games | Text | [Paper](https://arxiv.org/pdf/1806.11532) | [Code](https://github.com/microsoft/TextWorld) |
 | ScienceWorld | ①, ② | Embodied, Science | Text | [Paper](https://aclanthology.org/2022.emnlp-main.775/) | [Code](https://github.com/allenai/ScienceWorld) [Website](https://sciworld.apps.allenai.org/) |
 | AgentGym | ①, ④ | Text Games | Text | [Paper](https://aclanthology.org/2025.acl-long.1355/) | [Code](https://github.com/WooooDyy/AgentGym) [Website](https://agentgym.github.io/) |
+| S3Gym | ⑥, ④ | Text Games | Text | [Paper](https://arxiv.org/abs/2608.31100) | [Website](https://self-developing-agents.github.io/) |
 | Agentbench | ① | General | Text, Visual | [Paper](https://openreview.net/forum?id=zAdUB0aCTQ) | [Code](https://github.com/THUDM/AgentBench) |
 | InternBootcamp | ① | General, Coding, Logic | Text | [Paper](https://arxiv.org/abs/2508.08636) | [Code](https://github.com/InternLM/InternBootcamp) |
 | LoCoMo | ④ | Interaction | Text | [Paper](https://arxiv.org/abs/2402.17753) | [Code](https://github.com/snap-research/LoCoMo) [Website](https://snap-research.github.io/locomo/) |
